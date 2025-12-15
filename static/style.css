@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top, #2a145f, #0b0618);
+    color: #ffffff;
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #1b0b3a, #2f135f);
+  }
+  
+  .logo {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .menu a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #d1c4e9;
+  }
+  
+  .menu a:hover {
+    color: #ffffff;
+  }
+  
+  /* MAIN */
+  .container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  
+  .subtitle {
+    text-align: center;
+    color: #b39ddb;
+    margin-bottom: 30px;
+  }
+  
+  /* CARD */
+  .card {
+    background: linear-gradient(180deg, #2b145f, #1a0d33);
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.4);
+  }
+  
+  /* FORM */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+  }
+  
+  label {
+    font-size: 13px;
+    color: #c7bdf3;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: none;
+    background: #120822;
+    color: white;
+  }
+  
+  button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #8e2de2, #ff4ecd);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  /* RESULT */
+  .result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .badge {
+    background: #ff4ecd;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+  }
+  
+  /* PROGRESS */
+  .progress {
+    background: #120822;
+    border-radius: 10px;
+    margin: 15px 0;
+    height: 10px;
+  }
+  
+  .bar {
+    height: 10px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ff4ecd, #8e2de2);
+  }
+  
+  /* WARNA HASIL */
+  .result.baik {
+    border-left: 6px solid #22c55e;
+  }
+  
+  .result.cukup {
+    border-left: 6px solid #facc15;
+  }
+  
+  .result.buruk {
+    border-left: 6px solid #ef4444;
+  }
+  
+  ul {
+    margin-top: 10px;
+  }
+  

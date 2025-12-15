@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Sleep Quality Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">🧠 SmartSleep</div>
+  <div class="menu">
+    <a href="#">Prediksi</a>
+    <a href="#">Dataset</a>
+    <a href="#">Tentang</a>
+  </div>
+</nav>
+
+<!-- MAIN -->
+<div class="container">
+
+  <h1>Prediksi Kualitas Tidur</h1>
+  <p class="subtitle">Berdasarkan aktivitas penggunaan smartphone</p>
+
+  <!-- FORM -->
+  <form method="POST" class="card">
+    <div class="grid">
+      <div>
+        <label>Screen Time (jam/hari)</label>
+        <input type="number" step="0.1" name="screen" required>
+      </div>
+
+      <div>
+        <label>Screen Time Malam (jam)</label>
+        <input type="number" step="0.1" name="malam" required>
+      </div>
+
+      <div>
+        <label>Notifikasi Malam</label>
+        <input type="number" name="notif" required>
+      </div>
+
+      <div>
+        <label>Jam Tidur</label>
+        <input type="number" name="jam" required>
+      </div>
+
+      <div>
+        <label>Cek HP sebelum tidur</label>
+        <input type="number" name="cek" required>
+      </div>
+    </div>
+
+    <button type="submit">🔍 Prediksi</button>
+  </form>
+
+  <!-- HASIL -->
+  {% if result %}
+  <div class="card result {{ result|lower }}">
+    <div class="result-header">
+      <h2>{{ result }}</h2>
+      <span class="badge">{{ confidence }}%</span>
+    </div>
+
+    <div class="progress">
+      <div class="bar" style="width: {{ confidence }}%"></div>
+    </div>
+
+    <h3>Rekomendasi:</h3>
+    <ul>
+      {% for tip in tips %}
+      <li>{{ tip }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+</div>
+
+</body>
+</html>
